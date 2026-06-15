@@ -1,0 +1,30 @@
+{
+  "values": [
+    "minecraft:cow",
+    "minecraft:mooshroom",
+    "minecraft:sheep",
+    "minecraft:pig",
+    "minecraft:chicken",
+    "minecraft:horse",
+    "minecraft:donkey",
+    "minecraft:mule",
+    "minecraft:llama",
+    "minecraft:trader_llama",
+    "minecraft:rabbit",
+    "minecraft:fox",
+    "minecraft:turtle",
+    "minecraft:panda",
+    "minecraft:polar_bear",
+    "minecraft:wolf",
+    "minecraft:cat",
+    "minecraft:ocelot",
+    "minecraft:goat",
+    "minecraft:axolotl",
+    "minecraft:camel",
+    "minecraft:sniffer",
+    "minecraft:bee",
+    "minecraft:hoglin",
+    "minecraft:strider",
+    "minecraft:villager"
+  ]
+}
