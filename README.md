@@ -141,15 +141,15 @@ Overnight-Datapack/
 ├── LICENSE                              # CC BY-NC-ND 4.0
 ├── README.md
 └── data/
-    ├── minecraft/tags/functions/
+    ├── minecraft/tags/function/
     │   ├── load.json                    # Hook: runs on load/reload
     │   └── tick.json                    # Hook: runs every game tick
     └── overnight/
-        ├── tags/entity_types/
+        ├── tags/entity_type/
         │   └── growable_animals.json    # Baby animal types to accelerate
-        ├── predicates/
+        ├── predicate/
         │   └── is_baby.json             # Efficient baby entity check
-        └── functions/
+        └── function/
             ├── load.mcfunction          # Initialize scoreboards & defaults
             ├── tick.mcfunction          # Sleep state detection loop
             ├── sleep_start.mcfunction   # Save gamerules, apply acceleration
