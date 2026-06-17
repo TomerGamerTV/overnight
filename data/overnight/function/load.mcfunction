@@ -7,6 +7,7 @@
 scoreboard objectives add overnight dummy
 scoreboard objectives add overnight.age dummy
 scoreboard objectives add overnight.sleep dummy
+scoreboard objectives add overnight.click trigger
 
 # --- Set defaults (only on first load - preserves existing config) ---
 execute unless score #plants_on overnight matches 0.. run scoreboard players set #plants_on overnight 1

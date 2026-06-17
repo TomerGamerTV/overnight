@@ -15,3 +15,6 @@ execute unless score #original_fire overnight matches 0 run gamerule doFireTick 
 
 # --- Reset sleeping state ---
 scoreboard players set #is_sleeping overnight 0
+
+# --- Notify players ---
+tellraw @a [{"text":"[","color":"dark_gray"},{"text":"☽ Overnight","color":"gold"},{"text":"] ","color":"dark_gray"},{"text":"Good morning! Growth speed restored.","color":"gray","italic":true}]

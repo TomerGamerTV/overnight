@@ -16,5 +16,7 @@ gamerule doFireTick false
 # --- Apply plant/tree growth acceleration if enabled ---
 execute if score #plants_on overnight matches 1 run function overnight:apply_plant_speed
 
-# --- Notify sleeping players ---
-tellraw @a[nbt=!{SleepTimer:0s}] [{"text":"[","color":"dark_gray"},{"text":"☽ Overnight","color":"gold"},{"text":"] ","color":"dark_gray"},{"text":"Growth acceleration active!","color":"green","italic":true}]
+# --- Notify ALL players so it's visible ---
+execute if score #plants_on overnight matches 1 run tellraw @a [{"text":"[","color":"dark_gray"},{"text":"☽ Overnight","color":"gold"},{"text":"] ","color":"dark_gray"},{"text":"Growing crops & trees at ","color":"green"},{"score":{"name":"#plant_rate","objective":"overnight"},"color":"aqua"},{"text":"x speed!","color":"green"}]
+
+execute if score #plants_on overnight matches 0 if score #mobs_on overnight matches 1 run tellraw @a [{"text":"[","color":"dark_gray"},{"text":"☽ Overnight","color":"gold"},{"text":"] ","color":"dark_gray"},{"text":"Accelerating animal growth at ","color":"green"},{"score":{"name":"#mob_rate","objective":"overnight"},"color":"aqua"},{"text":"x speed!","color":"green"}]
