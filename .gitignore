@@ -9,7 +9,15 @@ desktop.ini
 *.swp
 *.swo
 *~
+*.iml
 
-# Misc
-*.bak
-*.tmp
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Log files
+*.log
+
+# Crash reports
+crash-reports/

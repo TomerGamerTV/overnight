@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "overnight",
+	"version": "${version}",
+	"name": "Overnight",
+	"description": "Accelerates crop, tree, and animal growth while players sleep.",
+	"authors": [
+		"TomerGamerTV"
+	],
+	"contact": {
+		"homepage": "https://github.com/TomerGamerTV/overnight"
+	},
+	"license": "CC-BY-NC-ND-4.0",
+	"icon": "assets/overnight/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tomergamertv.overnight.OvernightMod"
+		]
+	},
+	"mixins": [
+		"overnight.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
